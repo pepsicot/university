@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.obj
+*.out
+sort
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
